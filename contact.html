@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraset Tech</title>
+    <style>
+   
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            border-bottom: 3px solid #2E86C1;
+            background: linear-gradient(to right, rgb(18, 136, 97), rgb(9, 179, 179) );
+        }
+        .logo img{
+            width: 30px;
+            height: auto;
+        }
+           .navbar{
+            display: flex;
+            gap: 30px;
+
+        }
+        
+        .navlink{
+            text-decoration: none;
+            color: #082c3d;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: 600;
+            border-radius: 8px;
+    
+        }
+        .navlink:hover{
+            color: rgb(36, 12, 173);
+        }
+        .contact-map { 
+/* 57, 55. Map placeholder */    /* flex: 1 1 500px; */   
+ flex-direction: column  ;    
+min-height: 300px;    
+background-color: #ecf0f1;    
+border-radius: 12px;    
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* 59. border or shadow */   
+ display: flex;    
+justify-content: center;   
+ align-items: center;    
+font-weight: bold;    
+color: var(--primary-color);    
+text-transform: uppercase;
+}
+.map-container {    
+  width: 100%;       /* Full width of the parent container */     
+ max-width: 800px;  /* Optional: limit max width */     
+ height: 400px;     /* Set desired height */      
+margin: auto;      /* Center the map */      
+border: 2px solid #ccc;   
+ }   
+ iframe {      
+width: 100%;      
+height: 100%;      
+border: 0;   
+ }    
+.map {
+  font-size: 1.5px;
+}
+ 
+   .contact-intro {
+      text-align: center;
+      margin-top: 50px;
+      font-family: 'Poppins', sans-serif;
+    }
+    
+    .contact-section {
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      margin: 40px 20px;
+      gap: 30px;
+      padding: 20px;
+    }
+    
+    .contact-info {
+      flex: 1;
+      min-width: 250px;
+    }
+    
+    .contact-info h2 {
+      color: #2E86C1;
+    }
+    
+    .contact-map img {
+      width: 400px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    
+    .social-media {
+      text-align: center;
+      margin-top: 30px;
+    }
+    
+    .social-link {
+      display: inline-block;
+      margin: 0 10px;
+      transition: transform 0.3s;
+    }
+    
+    .social-link:hover {
+      transform: scale(1.2);
+    }
+    .foot {
+            text-align: center;
+            height: 60px;
+             background: linear-gradient(to right, rgb(18, 136, 97), rgb(9, 179, 179) );
+         }
+         .foot p {
+            padding-top: 25px;
+          }
+    
+  </style>
+    
+</head>
+<body>
+  <header>
+    <div class="logo">
+    <img src="Logo (2).png" alt="Company Logo">
+     </div>
+    <nav class="navbar">
+        <a href="index.html" class="navlink" >Home page</a>
+        <a href="services.html" class="navlink">Services</a>
+        <a href="contact.html" class="navlink">Contacts</a>
+    </nav>
+   </header> 
+      <main>
+        <div class="contact-map">
+          <h2 class="map">Find Us in Kpoeta, Ghana</h2>
+          <div class="map-container">
+              <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.123456789!2d0.478123!3d6.610123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1023456789abcdef%3A0xabcdef123456789!2sHo%2C%20Ghana!5e0!3m2!1sen!2sgh!4v1600000000000"
+                  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+          </div>
+
+        <section class="contact-intro">
+          <h1>Contact Us</h1>
+          <p>We’d love to hear from you! Reach out to us anytime using the information below.</p>
+        </section>
+        <section class="contact-section">
+            <div class="contact-info">
+              <h2>Get in Touch</h2>
+              <p><strong>Address:</strong> Bato Street, Kpoeta Ashanti, Ghana</p>
+              <p><strong>Phone:</strong> +233 54 453 7808</p>
+              <p><strong>Email:</strong> farmah599@gmail.com</p>
+            </div>
+          
+            <div class="contact-map">
+              <img src="https://via.placeholder.com/400x250?text=Map+Location" alt="Company Map">
+            </div>
+          </section>
+          <section class="social-media">
+            <a href="https://facebook.com" class="social-link">
+              <img src="facebook.png" alt="Facebook" width="30">
+            </a>
+            <a href="https://twitter.com" class="social-link">
+              <img src="twitter.png" alt="Twitter" width="30">
+            </a>
+            <a href="https://tictok.com" class="social-link">
+              <img src="tictok.png" alt="Tiktok" width="30">
+            </a>
+            <a href="https://youtube.com" class="social-link">
+              <img src="youtube.png" alt="Youtube" width="30">
+            </a>
+          </section>
+          <hr>
+          <footer class="foot">
+           <p> &copy;2025 FRASET TECH | All reghits reserved.</p>
+          </footer>
+            
+          
+      
+</body>
+</html>
